@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para o Amor da Minha Vida 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Montserrat',sans-serif;
+  background:#ffffff;
+  color:#222;
+  overflow-x:hidden;
+}
+
+/* ELEMENTOS FLUTUANDO */
+.float{
+  position:fixed;
+  bottom:-50px;
+  font-weight:900;
+  animation:subir linear forwards;
+  z-index:0;
+  pointer-events:none;
+}
+
+@keyframes subir{
+  to{ transform:translateY(-120vh); }
+}
+
+.container{
+  position:relative;
+  z-index:2;
+  max-width:1200px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+h1{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:55px;
+  margin-bottom:40px;
+}
+
+.timer-box{
+  background:#fff;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 15px 50px rgba(0,0,0,0.15);
+}
+
+#timer{
+  font-size:22px;
+  font-weight:700;
+  margin-top:15px;
+}
+
+.signature{
+  text-align:center;
+  font-size:28px;
+  font-weight:700;
+  margin-top:15px;
+  letter-spacing:6px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:60px;
+}
+
+.card{
+  background:#fff;
+  padding:25px;
+  border-radius:15px;
+  cursor:pointer;
+  transition:0.3s;
+  min-height:120px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.12);
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+.timeline{
+  margin-top:80px;
+  line-height:1.9;
+}
+
+.year{
+  margin-bottom:50px;
+}
+
+.year h2{
+  font-family:'Playfair Display',serif;
+  color:#e6005c;
+  margin-bottom:15px;
+  font-size:30px;
+}
+
+.final{
+  margin-top:80px;
+  text-align:center;
+  font-size:20px;
+  line-height:1.9;
+}
+
+.beat{
+  display:inline-block;
+  font-size:38px;
+  animation:beat 1s infinite;
+  color:#e6005c;
+}
+
+@keyframes beat{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.5);}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Para o Amor da Minha Vida 🤍</h1>
+
+<div class="timer-box">
+  <h3>Eu te amo há:</h3>
+  <div id="timer"></div>
+</div>
+
+<div class="signature">S + D</div>
+
+<div class="cards">
+<div class="card" onclick="toggle(this,'Sorriso','Seu sorriso é viciante. Quando você sorri, parece que o mundo inteiro fica mais leve.')"><h4>Sorriso</h4></div>
+<div class="card" onclick="toggle(this,'Rosto','Seu rosto é lindo em cada detalhe. Cada traço seu me encanta.')"><h4>Rosto</h4></div>
+<div class="card" onclick="toggle(this,'Cabelo','Seu cabelo é perfeito de qualquer jeito, solto ou preso.')"><h4>Cabelo</h4></div>
+<div class="card" onclick="toggle(this,'Corpo','Seu corpo é magnífico, mas o que mais me encanta é sua essência.')"><h4>Corpo</h4></div>
+<div class="card" onclick="toggle(this,'Beleza','Sua beleza vai além do que os olhos podem ver.')"><h4>Beleza</h4></div>
+<div class="card" onclick="toggle(this,'Voz','Sua voz é a minha paz.')"><h4>Voz</h4></div>
+<div class="card" onclick="toggle(this,'Risada','Sua risada ilumina qualquer ambiente.')"><h4>Risada</h4></div>
+<div class="card" onclick="toggle(this,'Olhos','Foi no seu olhar que eu me apaixonei.')"><h4>Olhos</h4></div>
+<div class="card" onclick="toggle(this,'Boca','Foi na sua boca que eu descobri o gosto do amor.')"><h4>Boca</h4></div>
+<div class="card" onclick="toggle(this,'Nariz','Até seu nariz é perfeito para mim.')"><h4>Nariz</h4></div>
+<div class="card" onclick="toggle(this,'Abraço','Seu abraço é o meu lugar seguro.')"><h4>Abraço</h4></div>
+<div class="card" onclick="toggle(this,'Amor','Seu amor me transformou.')"><h4>Amor</h4></div>
+<div class="card" onclick="toggle(this,'Cuidado','O jeito que você cuida de mim é único.')"><h4>Cuidado</h4></div>
+<div class="card" onclick="toggle(this,'Atenção e Carinho','Seu carinho e sua atenção fazem toda diferença na minha vida.')"><h4>Atenção & Carinho</h4></div>
+</div>
+
+<div class="timeline">
+
+<div class="year">
+<h2>2023</h2>
+<p>
+O ano onde tudo começou. Cheguei na igreja 3, pois fomos praticamente expulsos da igreja 1.
+Te vi e você puxou assunto. Você mal sabia que eu já tinha me apaixonado pelo seu olhar.
+Depois dali começamos a brincar de pique-esconde e eu ficava te abraçando atrás do bebedouro.
+Depois de alguns dias começamos a falar de namoro e, no dia 15 de março, às 19:30, você disse SIM para o meu pedido.
+Meses depois aparecemos na igreja usando aliança preta kkk.
+Fazíamos cartinhas e só conseguíamos conversar na igreja.
+Quando alguém queria achar você, me procurava também, pois sabia que você estaria comigo.
+Saímos juntos no Big Portion e tivemos vários churrascos na sua casa.
+Até que, em um deles, fomos atrás do caminhão… e ali saiu nosso primeiro beijo de língua.
+2023 foi perfeito.
+</p>
+</div>
+
+<div class="year">
+<h2>2024</h2>
+<p>
+Seu pai viu a cartinha que você deixou no sofá e começou a vigiar a gente duas vezes mais.
+Ficamos assustados, mas sempre nos respeitando.
+Chegaram Maria e Calebe. Por falta de maturidade, nos separamos e fizemos questão de machucar um ao outro.
+Eu colocava o fone e imaginava você pedindo para voltar.
+Sonhei que você se casava com outro e eu corria atrás de você.
+Mas seu coração já gostava da mesma pessoa desde 15/03/2023.
+Em novembro, jogando Brookhaven, uma boneca do Roblox perguntou: “Quem é o Davi?”
+E ali começamos a conversar todos os dias.
+Terminamos 2024 virando o Ano Novo juntos.
+</p>
+</div>
+
+<div class="year">
+<h2>2025</h2>
+<p>
+Sem dúvidas o pior ano da minha vida.
+Nossos pais nos proibiram e ficamos seis meses sem nos falar.
+Vivíamos apenas de cartinhas.
+Ameaças dos seus pais para mim e dos meus pais para você.
+Até que nos beijamos escondidos e você pegou o celular para falar comigo.
+Nós voltamos.
+Mas vieram brigas por ciúmes da minha parte.
+Se aprendi algo em 2025 foi confiar em você.
+Mesmo no caos, sempre dávamos um jeito de nos encontrar.
+</p>
+</div>
+
+<div class="year">
+<h2>2026</h2>
+<p>
+O ano começou mal, com brigas por causa de celular.
+Separação, decepções e sonhos que pareciam não acontecer.
+Mas meu amor continua o mesmo de 2023.
+Eu errei, e muito.
+Sei consertar perfeitamente? Talvez não.
+Mas por você eu luto contra um leão.
+</p>
+</div>
+
+</div>
+
+<div class="final">
+Essa é a nossa história.
+Ela não merece acabar assim.
+Se esse site significar algo, vem falar comigo.
+Eu te amo hoje e sempre.
+Te amo mais que ontem e menos que amanhã.
+Não me deixa, por favor.
+Eu te amo MUITOOO <span class="beat">❤</span>
+</div>
+
+</div>
+
+<script>
+
+const startDate = new Date(2022, 2, 15, 19, 30, 0);
+
+function updateTimer(){
+  const now = new Date();
+
+  let years = now.getFullYear() - startDate.getFullYear();
+  let months = now.getMonth() - startDate.getMonth();
+  let days = now.getDate() - startDate.getDate();
+  let hours = now.getHours() - startDate.getHours();
+  let minutes = now.getMinutes() - startDate.getMinutes();
+
+  if(minutes < 0){ minutes += 60; hours--; }
+  if(hours < 0){ hours += 24; days--; }
+  if(days < 0){
+    const lastMonth = new Date(now.getFullYear(), now.getMonth(), 0);
+    days += lastMonth.getDate();
+    months--;
+  }
+  if(months < 0){ months += 12; years--; }
+
+  document.getElementById("timer").innerHTML =
+    `${years} anos, ${months} meses, ${days} dias, ${hours} horas e ${minutes} minutos`;
+}
+
+setInterval(updateTimer,60000);
+updateTimer();
+
+function toggle(card,title,text){
+  if(card.innerHTML.includes("<h4>")){
+    card.innerHTML = "<p>"+text+"</p>";
+  }else{
+    card.innerHTML = "<h4>"+title+"</h4>";
+  }
+}
+
+function criarElemento(){
+  const el = document.createElement("div");
+  el.classList.add("float");
+
+  const itens = ["❤","💖","💘","EU TE AMO","EU TE AMO"];
+  el.innerHTML = itens[Math.floor(Math.random()*itens.length)];
+
+  el.style.left = Math.random()*100 + "vw";
+  el.style.fontSize = (20 + Math.random()*35) + "px";
+  el.style.animationDuration = (5 + Math.random()*5) + "s";
+  el.style.color = "#e6005c";
+
+  document.body.appendChild(el);
+  setTimeout(()=>{el.remove()},10000);
+}
+
+setInterval(criarElemento,600);
+
+</script>
+
+</body>
+</html>
